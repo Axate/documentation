@@ -21,7 +21,7 @@ Adding the script is easy, there are two parts that ideally will go into the bod
 ```html
 <link rel="preload" href="https://wallet-staging.axate.io/bundle.js" as="script">
 
-<script src="https://wallet-staging.axate.io/bundle.js"></script>
+<script src="https://wallet-staging.axate.io/bundle.js" async></script>
 
 <div id="axate-wallet" 
 data-selector-premium-content=".premium" 
@@ -37,7 +37,7 @@ The configuration contains the premium class and Axate-notice class attributes.
 
 * The script specifies that anything on the page that is attributed with the class “premium” will treated by Axate as a premium, paid-for article, i.e. it specifies the part of the page which contains the premium content.
 
-* The element on the page that is attributed with the class “agate-notice” will be used to display a page notices to users embedded within your page by Axate. This is used for registration purposes, to display a “call to action” inviting the user to register for Axate. There are also other circumstances in which Axate needs to display a page notice. Wherever you put this element determines where the page notice will appear, and the lead-in will appear above it.
+* The element on the page that is attributed with the class “axate-notice” will be used to display a page notice to users embedded within your page by Axate. This is used for registration purposes, to display a “call to action” inviting the user to register for Axate. There are also other circumstances in which Axate needs to display a page notice. Wherever you put this element determines where the page notice will appear, and the lead-in will appear above it. If there is no element on the page with the "axate-notice" attribute, then it will be displayed after the number of characters that you have specified in your Axate account.
 
 That’s the most technical bit done! The next step is to mark articles as premium...
 
